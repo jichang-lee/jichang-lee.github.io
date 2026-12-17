@@ -16,7 +16,7 @@
 <main class="page">
 
 	<header class="intro">
-		<img class="photo" src="{{ site.profile_image }}" alt="{{ site.name }} 사진" width="156" height="208">
+		<img class="photo" src="{{ site.profile_image }}" alt="{{ site.name }} 사진" width="137" height="182">
 		<h1>{{ site.name }}<span>{{ site.role }}</span></h1>
 		<p class="links">
 			{% for contact in site.contact_list %}<a href="{{ contact.url }}">{{ contact.title }}</a>
@@ -37,23 +37,22 @@
 					{% for item in career.items %}<li>{{ item }}</li>
 					{% endfor %}
 				</ul>
-			</article>
-			{% endfor %}
-		</div>
-	</section>
-
-	<section>
-		<h2>{{ site.project_meta }}</h2>
-		<div>
-			{% for project in site.project_list %}
-			<article>
-				<h3>{{ project.name }}<time>{{ project.date }}</time></h3>
-				<p class="summary">{{ project.summary }}</p>
-				<ul>
-					{% for item in project.items %}<li>{{ item }}</li>
+				{% if career.projects %}
+				<div class="projects">
+					<p class="projects-title">{{ site.project_meta }}</p>
+					{% for project in site.project_list %}
+					<div class="project">
+						<h4>{{ project.name }}<time>{{ project.date }}</time></h4>
+						<p class="summary">{{ project.summary }}</p>
+						<ul>
+							{% for item in project.items %}<li>{{ item }}</li>
+							{% endfor %}
+						</ul>
+						<p class="stack">{{ project.stack }}</p>
+					</div>
 					{% endfor %}
-				</ul>
-				<p class="stack">{{ project.stack }}</p>
+				</div>
+				{% endif %}
 			</article>
 			{% endfor %}
 		</div>

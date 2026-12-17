@@ -2,7 +2,7 @@ title: 이지창 | 백엔드 개발자
 name: 이지창
 role: 백엔드 개발자
 profile_image: images/profile.jpg
-description: 예약, 결제, 정산과 검색을 개발하는 백엔드 개발자 이지창입니다.
+description: 결제·정산과 외부 연동을 다뤄 온 3년 차 백엔드 개발자 이지창입니다.
 
 baseurl: ""
 url: "https://jichang-lee.github.io"
@@ -14,35 +14,32 @@ contact_list:
   url: "mailto:jccc23@naver.com"
 - title: GitHub
   url: https://github.com/jichang-lee
-- title: Blog
-  url: https://zcxang.tistory.com
 
 
 # 소개
-about_header: 비즈니스에 깊이 스며들어, 끝까지 검증하는 백엔드 개발자입니다.
+about_header: 결제·정산과 외부 연동을 다뤄 온 3년 차 백엔드 개발자입니다.
 about_content: >-
-  숙박 예약 플랫폼 알챗에서 예약, 결제, 정산과 외부 숙소 14,000여 개의 연동과 검색을 개발하고 있습니다.
-  병원 인프라 운영으로 일을 시작해서 지금도 배포와 장애 대응을 함께 맡고 있습니다.
-  반복되는 일은 AI로 자동화하고, 설계와 검증 기준은 직접 정합니다.
+  숙박 예약 플랫폼 알챗에서 예약·결제·정산을 맡고, 외부 숙소 14,000여 개를 들여와 검색에 붙였습니다.
+  병원 인프라 운영으로 일을 시작해서 지금도 배포와 장애 대응을 직접 합니다.
 
 
-# 경력 (최신순)
+# 경력 (최신순). projects: true 인 경력 아래에 프로젝트 목록을 붙인다
 career_meta: 경력
 career_list:
 - name: 알챗 (구 잠바구니)
   date: 2026.02 - 현재
   summary: 숙박 예약 플랫폼(OTA) 백엔드 개발과 운영
   items:
-  - "예약·결제·정산, 외부 숙소 연동, 통합 인증 서버 개발 (아래 프로젝트 참고)"
+  - "이전 백엔드 개발자가 퇴사하고 4개월 뒤 동료 1명과 함께 입사해, 백엔드 전체를 둘이 기획별로 나눠 개발·운영"
   - "리뷰 이벤트 개발. 포인트와 응모권을 퇴실 후 확정하고 예약 취소 시 회수"
-  - "RDS Blue/Green으로 MariaDB 업그레이드, 실제 다운타임 <strong>12초</strong>"
-  - "운영 EKS를 1.32에서 1.34로 중단 없이 업그레이드"
-  - "AI로 PR 리뷰부터 머지, 배포 확인까지 자동화. 7주간 <strong>PR 150건 리뷰, 141건 머지</strong>"
+  - "운영 EKS를 1.34로 업그레이드하는 동안 헬스체크 실패와 서비스 중단 0회"
+  - "동료 PR을 AI가 먼저 리뷰하고, 지적과 충돌이 없을 때만 머지되도록 자동화. 7주간 PR 150건 리뷰"
+  projects: true
 - name: 포유소프트
   date: 2024.02 - 2025.08
   summary: 모바일 앱과 웹 서비스 백엔드 개발
   items:
-  - "생물 탐사 앱 지구사랑탐사대 API 개발. 단건 쿼리를 벌크 연산으로 바꿔 응답 시간을 <strong>4초에서 1초로</strong> 단축"
+  - "생물 탐사 앱 지구사랑탐사대 API 개발. 건별 쿼리를 묶음 처리로 바꿔 응답 시간을 <strong>4초에서 1초로</strong> 단축"
   - "FCM 푸시, 랭킹·뱃지 배치, 사업자 인증 개발"
   - "PG 연동 가맹점의 일·월 정산 조회, 인보이스와 송금 영수증 엑셀 생성 개발"
   - "무대예술전문인 자격검정 사이트 유지보수. 계정 찾기 오류와 합격자 조회 속도를 개선하고 고객 만족도를 3점에서 4.5점으로 향상"
@@ -58,57 +55,48 @@ career_list:
   - "가상 머신, 네트워크 IP, 보안 정책 관리와 그룹웨어 전자결재 양식 개발"
 
 
-# 프로젝트 (모두 알챗)
-project_meta: 프로젝트
+# 알챗 주요 프로젝트
+project_meta: 주요 프로젝트
 project_list:
 - name: 외부 숙소 연동과 통합 검색
   date: 2026.09 - 현재
-  summary: 알챗에서 자사 숙소와 외부 숙소 14,000여 개를 한 번에 검색하는 기능
+  summary: 자사 숙소와 외부 숙소 14,000여 개를 한 번에 검색하는 기능. 수집과 검색을 맡음
   items:
   - "숙소, 객실, 요금, 재고, 이미지를 수집하고 이후 변경은 웹훅과 SQS로 반영. 실패한 건은 재시도"
-  - "숙소와 체크인 날짜별 검색 문서 약 133만 건을 Elasticsearch로 구성"
-  - "검색할 때 문서 본문을 읽는 비용이 원인인 것을 찾아 색인 필드만 읽도록 변경. 전국 검색 <strong>318ms에서 58ms로</strong> 단축 (로컬 1.5만 건 기준)"
+  - "숙소와 체크인 날짜별로 검색 문서 약 133만 건을 Elasticsearch에 구성"
+  - "검색이 느린 원인이 문서마다 본문 전체를 읽는 구조인 것을 찾아, 색인된 값만 읽도록 변경. 전국 검색 <strong>318ms에서 58ms로</strong> 단축 (테스트 데이터 1.5만 문서, Elasticsearch 응답 중앙값)"
   stack: Spring Boot, Elasticsearch, SQS, S3
-- name: 예약·결제·정산
-  date: 2026.02 - 현재
+- name: 결제 수수료 개편과 정산
+  date: 2026.03 - 2026.06
   summary: 수수료를 이용자 대신 점주가 내도록 바꾸면서 결제, 환불, 정산 계산을 다시 설계
   items:
-  - "숙소별 수수료율을 적용하고 결제 시점의 요율로 정산해 과환불 방지"
-  - "신·구 정책이 섞인 운영 정산 18건을 모두 대조해 금액 일치 확인"
-  - "Redis 락과 Toss 멱등키로 중복 환불과 쿠폰 이중 사용 차단. 로컬 k6로 <strong>최대 1,000명 동시 결제</strong> 검증"
+  - "숙소별 수수료율을 적용하고, 결제 당시 요율로 정산해 정책 변경 뒤 과환불 방지"
+  - "신·구 정책이 섞인 운영 정산 18건을 결제 원본 데이터로 다시 계산해 <strong>18건 모두 일치</strong> 확인"
+  - "Redis 락과 Toss 멱등키로 중복 환불과 쿠폰 이중 사용 차단. k6 부하 테스트로 최대 1,000명 동시 결제 검증"
   stack: Spring Boot, JPA, MariaDB, Redis, Toss Payments
 - name: 숙박 CMS 연동과 객실 자동판매
-  date: 2026.02 - 현재
+  date: 2026.02 - 2026.07
   summary: 호텔 PMS와 OTA를 잇는 채널 관리 시스템(WingsCMS)을 통해 예약, 재고, 요금을 연동
   items:
   - "CMS가 보내는 날짜별 재고와 요금을 반영하고, 알챗의 예약과 취소를 CMS로 전송"
-  - "CMS에서 예약 확정에 실패하면 주문을 <strong>자동 취소하고 전액 환불</strong>"
+  - "CMS가 예약 확정 실패를 응답하면 주문을 <strong>자동 취소하고 전액 환불</strong>"
   - "CMS를 쓰지 않는 숙소는 요일별 요금표로 판매 정보를 자동 생성하는 배치 개발"
   stack: Spring Boot, Spring Batch, MariaDB, SQS
-- name: 통합 인증 서버와 제휴 커머스 연동
-  date: 2026.05 - 2026.08
-  summary: 알챗을 포함한 여러 서비스가 하나의 계정을 쓰기 위한 인증 서버와 혜택 연동
-  items:
-  - "Spring Authorization Server로 OAuth2/PKCE 인증 서버 개발. 기존 회원 체계를 유지한 채 SSO로 옮길 수 있도록 설계"
-  - "Cafe24와 자사의 포인트, 쿠폰을 양방향으로 맞추는 서비스 개발. 중복 요청은 한 번만 반영하고, 자동 처리가 안 되는 건은 수동 검토로 분리"
-  stack: Java 25, Spring Boot 4, PostgreSQL, SQS
 
 
 # 기술
 tech_meta: 기술
 tech_list:
 - name: Backend
-  items: Java, Kotlin, Spring Boot, JPA, QueryDSL
+  items: Java, Kotlin, Spring Boot, JPA, QueryDSL, Spring Batch
 - name: Data
-  items: MariaDB, Redis, Elasticsearch, DynamoDB, Flyway
+  items: MariaDB, PostgreSQL, Redis, Elasticsearch, Flyway
 - name: Infra
-  items: AWS (EKS, Lambda, SQS, Kinesis, S3, RDS), Docker, Kubernetes, GitHub Actions
+  items: AWS (EKS, SQS, S3, RDS), Docker, Kubernetes, GitHub Actions
 - name: Test
   items: JUnit5, Testcontainers, k6
-- name: Frontend
-  items: JavaScript, Vue3
 - name: AI
-  items: Claude Code, Codex, Orca (멀티 에이전트 오케스트레이션), MCP
+  items: Claude Code, Codex
 
 
 # 교육 (최신순)
