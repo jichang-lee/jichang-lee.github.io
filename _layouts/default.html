@@ -269,6 +269,20 @@
 										</div>
 
 										<div class="timeline-label">
+											<h2><a href="#" target="_blank">외부 숙소 14,000여 개 연동 · 통합 검색</a></h2>
+											<p>외부 공급사 숙소를 자사 숙소와 한 번에 검색할 수 있게 만든 프로젝트입니다.<br><br> * 숙소 14,000여 개의 객실·요금·재고·이미지 수집 파이프라인 구현<br> * 웹훅과 SQS로 상품 변경을 반영하고, 실패 시 재시도·복구 처리<br> * 자사·외부 숙소 통합 검색 구현 (Elasticsearch 문서 약 133만 건)<br> ➡️ 검색 시 문서 본문 대신 색인 필드만 읽도록 개선해 전국 검색 318ms → 58ms (로컬 1.5만 건, p50)</p>
+										</div>
+									</div>
+								</article>
+
+								<article class="timeline-entry animate-box" data-animate-effect="fadeInLeft"> <!-- 왼쪽에서 -->
+									<div class="timeline-entry-inner">
+
+										<div class="timeline-icon color-1">
+											<i class="icon-battery"></i>
+										</div>
+
+										<div class="timeline-label">
 											<h2><a href="#" target="_blank">통합 인증 서버 · 제휴 커머스 연동</a></h2>
 											<p>여러 서비스가 하나의 계정 체계를 공유하도록 인증 서버를 신규 구축하고, 외부 커머스 채널과 회원 혜택을 연동한 프로젝트입니다.<br><br> * Spring Authorization Server 기반 OAuth2/PKCE 인증 서버 신규 구축 (Java 25 · Spring Boot 4 · PostgreSQL)<br> * 서비스별 회원 식별자 매핑 체계를 설계해 기존 회원 체계를 유지한 채 SSO 전환<br> * Cafe24와 자사 포인트·쿠폰 원장을 연결하는 로열티 연동 서비스 구현<br> ➡️ Outbox·SQS·상태머신으로 양방향 동기화의 멱등 처리·재시도·수동 검토 흐름 구축</p>
 										</div>
