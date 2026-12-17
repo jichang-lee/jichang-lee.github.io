@@ -31,7 +31,7 @@ career_meta: 경력
 career_list:
 - name: 알챗 (구 잠바구니)
   date: 2026.02 - 현재
-  summary: 숙박 예약 플랫폼 백엔드 개발과 운영
+  summary: 숙박 예약 플랫폼(OTA) 백엔드 개발과 운영
   items:
   - "예약·결제·정산, 외부 숙소 연동, 통합 인증 서버 개발 (아래 프로젝트 참고)"
   - "리뷰 이벤트 개발. 포인트와 응모권을 퇴실 후 확정하고 예약 취소 시 회수"
@@ -79,7 +79,7 @@ project_list:
   stack: Spring Boot, JPA, MariaDB, Redis, Toss Payments
 - name: 숙박 CMS 연동과 객실 자동판매
   date: 2026.02 - 현재
-  summary: 호텔이 쓰는 객실 관리 시스템(WingsCMS)과 알챗의 예약, 재고, 요금을 맞추는 기능
+  summary: 호텔 PMS와 OTA를 잇는 채널 관리 시스템(WingsCMS)을 통해 예약, 재고, 요금을 연동
   items:
   - "CMS가 보내는 날짜별 재고와 요금을 반영하고, 알챗의 예약과 취소를 CMS로 전송"
   - "CMS에서 예약 확정에 실패하면 주문을 <strong>자동 취소하고 전액 환불</strong>"
