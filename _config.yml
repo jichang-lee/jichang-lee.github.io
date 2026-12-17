@@ -1,132 +1,13 @@
 title: 이지창 | 백엔드 개발자
-name: JICHANG LEE
-email: jccc23@naver.com
-description: >-
-  Backend Developer 
-
+name: 이지창
+role: 백엔드 개발자
+description: 예약, 결제, 정산과 검색을 개발하는 백엔드 개발자 이지창입니다.
 
 baseurl: ""
 url: "https://jichang-lee.github.io"
 
 
-# profile 이미지
-profile_image: images/profile.jpg
-
-
-
-# Custom Color
-primary: 0B0719 #메인 폰트 컬러 
-primary_hover: 44A4F2 #메인 버튼색 
-color_1: CF94D8 #bar1
-color_2: CF94D8 #bar2
-color_3: CF94D8 #bar3
-color_4: CF94D8 #bar4 
-color_5: CF94D8
-color_6: CF94D8
-
-
-
-# About
-about_meta: About Me
-about_content: >-
-  <strong>비즈니스에 깊이 스며들어, 끝까지 검증하는 백엔드 개발자 이지창입니다.</strong> <br>
-  숙박 예약 플랫폼 알챗에서 예약, 결제, 정산과 외부 숙소 14,000여 개의 연동과 검색을 개발하고 있습니다. <br>
-  병원 인프라 운영으로 일을 시작해서 지금도 배포와 장애 대응을 함께 맡고 있습니다. <br>
-  기획자나 고객과 직접 이야기하며 일해 왔고, 유지보수하던 사이트의 고객 만족도를 3점에서 4.5점으로 올렸습니다. <br>
-  PR 리뷰처럼 반복되는 일은 AI로 자동화하고, 설계와 검증 기준은 직접 정합니다.
-
-
-# Tech skill
-tech_meta: Tech Skills
-tech_list: # 형식에 맞추어 항목 추가
-- name: Backend
-  items: "Java, Kotlin, Spring Boot, JPA, QueryDSL"
-- name: Data
-  items: "MariaDB, Redis, Elasticsearch, DynamoDB, Flyway"
-- name: Infra
-  items: "AWS (EKS, Lambda, SQS, Kinesis, S3, RDS), Docker, Kubernetes, GitHub Actions"
-- name: Test
-  items: "JUnit5, Testcontainers, k6"
-- name: Frontend
-  items: "JavaScript, Vue3"
-- name: AI
-  items: "Claude Code, Codex, Orca (멀티 에이전트 오케스트레이션), MCP"
-
-
-# Career (최신순)
-career_meta: Career
-career_list:
-- name: 주식회사 알챗
-  date: 2026.02 ~ 재직 중
-  summary: 숙박 예약 플랫폼 백엔드 개발과 운영
-  items:
-  - "예약, 결제, 정산과 외부 숙소 연동, 통합 인증 서버를 개발했습니다. 자세한 내용은 아래 프로젝트에 적었습니다."
-  - "리뷰 이벤트 백엔드를 개발했습니다. 포인트와 응모권은 퇴실 후에 확정하고, 예약을 취소하면 회수합니다."
-  - "RDS Blue/Green 방식으로 MariaDB를 업그레이드했습니다. <strong>실제 다운타임은 12초</strong>였습니다."
-  - "운영 EKS를 1.32에서 1.34로 <strong>서비스 중단 없이</strong> 올렸습니다."
-  - "Testcontainers로 E2E 테스트 환경을 만들고, PR 리뷰부터 배포 확인까지 자동화했습니다."
-- name: (주)포유소프트
-  date: 2024.02 ~ 2025.08
-  summary: 모바일 앱과 웹 서비스 백엔드 개발
-  items:
-  - "생물 탐사 기록 앱 지구사랑탐사대의 API를 개발했습니다. 단건으로 처리하던 쿼리를 QueryDSL 벌크 연산으로 바꿔 <strong>응답 시간을 4초에서 1초로</strong> 줄였습니다."
-  - "FCM 푸시, 랭킹과 뱃지 배치, 사업자 인증 기능을 만들었습니다."
-  - "PG 연동 가맹점의 일별, 월별 정산 조회와 인보이스, 송금 영수증 엑셀 생성 기능을 개발했습니다."
-  - "무대예술전문인 자격검정 사이트를 유지보수했습니다. 본인인증 값이 달라 계정을 찾지 못하던 문제를 해결하고, 합격자 조회 속도를 개선했습니다."
-- name: (주)제이랩
-  date: 2023.08 ~ 2023.11 (인턴)
-  summary: 웹 프론트엔드 개발
-  items:
-  - "주문 상품, 결제 내역, 1:1 문의 화면을 개발하고 클라이언트 기획자와 요구사항을 조율했습니다."
-- name: 의정부 을지대학교병원
-  date: 2020.08 ~ 2022.08
-  summary: 운영 인프라팀
-  items:
-  - "가상 머신, 네트워크 IP, 보안 정책을 관리하고 그룹웨어 전자결재 양식을 개발했습니다."
-
-
-# Project
-project_meta: Project
-project_list:
-- name: 알챗 (구 잠바구니) 예약, 결제, 정산
-  summary: 수수료를 이용자 대신 점주가 내도록 정책이 바뀌면서 결제, 환불, 정산 계산을 다시 설계했습니다.
-  items:
-  - "숙소마다 다른 수수료율을 적용하고, 결제 시점의 요율로 정산해 과환불을 막았습니다."
-  - "신·구 정책이 섞인 <strong>운영 정산 18건을 모두 대조</strong>해 금액이 일치하는 것을 확인했습니다."
-  - "Redis 락과 Toss 멱등키로 중복 환불과 쿠폰 이중 사용을 막고, 로컬 k6로 <strong>최대 1,000명 동시 결제</strong>를 검증했습니다."
-  - "숙박 CMS(WingsCMS)와 예약, 재고, 요금을 연동했습니다. 예약 확정에 실패하면 자동으로 취소하고 전액 환불합니다."
-  stack: "Spring Boot, JPA, MariaDB, Redis, Toss Payments"
-- name: 알챗 외부 숙소 연동과 통합 검색
-  summary: 자사 숙소와 외부 공급사 숙소 14,000여 개를 한 번에 검색할 수 있게 만들었습니다.
-  items:
-  - "숙소, 객실, 요금, 재고, 이미지를 수집하고 이후 변경은 웹훅과 SQS로 받아 반영합니다. 실패한 건은 재시도합니다."
-  - "숙소와 체크인 날짜별로 만든 <strong>검색 문서 약 133만 건</strong>을 Elasticsearch로 조회합니다."
-  - "검색이 느린 원인이 문서 본문을 읽는 비용인 것을 찾아 색인 필드만 읽도록 바꿨습니다. 로컬 1.5만 건 기준 전국 검색이 <strong>318ms에서 58ms로</strong> 줄었습니다."
-  stack: "Spring Boot, Elasticsearch, SQS, S3"
-- name: 알챗 통합 인증 서버와 제휴 커머스 연동
-  summary: 여러 서비스가 하나의 계정을 쓰도록 인증 서버를 새로 만들고, 외부 쇼핑몰과 회원 혜택을 연동했습니다.
-  items:
-  - "Spring Authorization Server로 OAuth2/PKCE 인증 서버를 만들고, 기존 회원 체계를 유지한 채 SSO로 전환했습니다."
-  - "Cafe24와 자사의 포인트, 쿠폰을 양쪽에서 맞추는 서비스를 개발했습니다. 같은 요청이 여러 번 와도 한 번만 반영하고, 자동으로 해결되지 않는 건은 사람이 확인하도록 넘깁니다."
-  stack: "Java 25, Spring Boot 4, PostgreSQL, SQS"
-
-
-# Education (최신순)
-edu_meta: Education
-edu_list:
-- title: 노원 그린컴퓨터학원
-  subtitle: Java, Spring Boot 웹 백엔드 개발자 양성과정
-  date: 2022.11 ~ 2023.05
-- title: 서일대학교
-  subtitle: 전기과 (중퇴)
-  date: 2015.03 ~ 2016.02
-- title: 의정부공업고등학교
-  subtitle: 컴퓨터응용기계과
-  date: 2011.03 ~ 2014.02
-
-
-# Contact
-contact_meta: Contact
+# 연락처
 contact_list:
 - title: jccc23@naver.com
   url: "mailto:jccc23@naver.com"
@@ -134,6 +15,106 @@ contact_list:
   url: https://github.com/jichang-lee
 - title: Blog
   url: https://zcxang.tistory.com
+
+
+# 소개
+about_header: 비즈니스에 깊이 스며들어, 끝까지 검증하는 백엔드 개발자입니다.
+about_content: >-
+  숙박 예약 플랫폼 알챗에서 예약, 결제, 정산과 외부 숙소 14,000여 개의 연동과 검색을 개발하고 있습니다.
+  병원 인프라 운영으로 일을 시작해서 지금도 배포와 장애 대응을 함께 맡고 있습니다.
+  반복되는 일은 AI로 자동화하고, 설계와 검증 기준은 직접 정합니다.
+
+
+# 경력 (최신순)
+career_meta: 경력
+career_list:
+- name: 알챗 (구 잠바구니)
+  date: 2026.02 - 현재
+  summary: 숙박 예약 플랫폼 백엔드 개발과 운영
+  items:
+  - "예약·결제·정산, 외부 숙소 연동, 통합 인증 서버 개발 (아래 프로젝트 참고)"
+  - "리뷰 이벤트 개발. 포인트와 응모권을 퇴실 후 확정하고 예약 취소 시 회수"
+  - "RDS Blue/Green으로 MariaDB 업그레이드, 실제 다운타임 <strong>12초</strong>"
+  - "운영 EKS를 1.32에서 1.34로 중단 없이 업그레이드"
+  - "AI로 PR 리뷰부터 머지, 배포 확인까지 자동화. 7주간 <strong>PR 150건 리뷰, 141건 머지</strong>"
+- name: 포유소프트
+  date: 2024.02 - 2025.08
+  summary: 모바일 앱과 웹 서비스 백엔드 개발
+  items:
+  - "생물 탐사 앱 지구사랑탐사대 API 개발. 단건 쿼리를 벌크 연산으로 바꿔 응답 시간을 <strong>4초에서 1초로</strong> 단축"
+  - "FCM 푸시, 랭킹·뱃지 배치, 사업자 인증 개발"
+  - "PG 연동 가맹점의 일·월 정산 조회, 인보이스와 송금 영수증 엑셀 생성 개발"
+  - "무대예술전문인 자격검정 사이트 유지보수. 계정 찾기 오류와 합격자 조회 속도를 개선하고 고객 만족도를 3점에서 4.5점으로 향상"
+- name: 제이랩
+  date: 2023.08 - 2023.11
+  summary: 웹 프론트엔드 인턴
+  items:
+  - "주문 상품, 결제 내역, 1:1 문의 화면 개발"
+- name: 의정부 을지대학교병원
+  date: 2020.08 - 2022.08
+  summary: 운영 인프라팀
+  items:
+  - "가상 머신, 네트워크 IP, 보안 정책 관리와 그룹웨어 전자결재 양식 개발"
+
+
+# 프로젝트 (모두 알챗)
+project_meta: 프로젝트
+project_list:
+- name: 외부 숙소 연동과 통합 검색
+  date: 2026.09 - 현재
+  summary: 알챗에서 자사 숙소와 외부 숙소 14,000여 개를 한 번에 검색하는 기능
+  items:
+  - "숙소, 객실, 요금, 재고, 이미지를 수집하고 이후 변경은 웹훅과 SQS로 반영. 실패한 건은 재시도"
+  - "숙소와 체크인 날짜별 검색 문서 약 133만 건을 Elasticsearch로 구성"
+  - "검색할 때 문서 본문을 읽는 비용이 원인인 것을 찾아 색인 필드만 읽도록 변경. 전국 검색 <strong>318ms에서 58ms로</strong> 단축 (로컬 1.5만 건 기준)"
+  stack: Spring Boot, Elasticsearch, SQS, S3
+- name: 예약·결제·정산
+  date: 2026.02 - 현재
+  summary: 수수료를 이용자 대신 점주가 내도록 바꾸면서 결제, 환불, 정산 계산을 다시 설계
+  items:
+  - "숙소별 수수료율을 적용하고 결제 시점의 요율로 정산해 과환불 방지"
+  - "신·구 정책이 섞인 운영 정산 18건을 모두 대조해 금액 일치 확인"
+  - "Redis 락과 Toss 멱등키로 중복 환불과 쿠폰 이중 사용 차단. 로컬 k6로 <strong>최대 1,000명 동시 결제</strong> 검증"
+  - "숙박 CMS(WingsCMS)와 예약, 재고, 요금 연동. 예약 확정에 실패하면 자동 취소 후 전액 환불"
+  stack: Spring Boot, JPA, MariaDB, Redis, Toss Payments
+- name: 통합 인증 서버와 제휴 커머스 연동
+  date: 2026.05 - 2026.08
+  summary: 알챗을 포함한 여러 서비스가 하나의 계정을 쓰기 위한 인증 서버와 혜택 연동
+  items:
+  - "Spring Authorization Server로 OAuth2/PKCE 인증 서버 개발. 기존 회원 체계를 유지한 채 SSO로 옮길 수 있도록 설계"
+  - "Cafe24와 자사의 포인트, 쿠폰을 양방향으로 맞추는 서비스 개발. 중복 요청은 한 번만 반영하고, 자동 처리가 안 되는 건은 수동 검토로 분리"
+  stack: Java 25, Spring Boot 4, PostgreSQL, SQS
+
+
+# 기술
+tech_meta: 기술
+tech_list:
+- name: Backend
+  items: Java, Kotlin, Spring Boot, JPA, QueryDSL
+- name: Data
+  items: MariaDB, Redis, Elasticsearch, DynamoDB, Flyway
+- name: Infra
+  items: AWS (EKS, Lambda, SQS, Kinesis, S3, RDS), Docker, Kubernetes, GitHub Actions
+- name: Test
+  items: JUnit5, Testcontainers, k6
+- name: Frontend
+  items: JavaScript, Vue3
+- name: AI
+  items: Claude Code, Codex, Orca (멀티 에이전트 오케스트레이션), MCP
+
+
+# 교육 (최신순)
+edu_meta: 교육
+edu_list:
+- title: 노원 그린컴퓨터학원
+  subtitle: Java, Spring Boot 웹 백엔드 개발자 양성과정
+  date: 2022.11 - 2023.05
+- title: 서일대학교
+  subtitle: 전기과 (중퇴)
+  date: 2015.03 - 2016.02
+- title: 의정부공업고등학교
+  subtitle: 컴퓨터응용기계과
+  date: 2011.03 - 2014.02
 
 
 optional_front_matter:

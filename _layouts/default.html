@@ -1,184 +1,83 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
-	<head>
+<html lang="ko">
+<head>
 	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<title>{{ site.title }}</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="{{ site.description }}" />
-	<meta name="keywords" content="" />
-	<meta name="author" content="" />
-
-  <!-- Facebook and Twitter integration -->
-	<meta property="og:title" content="{{ site.title }}"/>
-	<meta property="og:image" content="{{ site.url }}/images/cover_bg_2.jpeg"/>
-	<meta property="og:url" content="{{ site.url }}"/>
-	<meta property="og:site_name" content=""/>
-	<meta property="og:description" content="{{ site.description }}"/>
-	<meta name="twitter:title" content="" />
-	<meta name="twitter:image" content="" />
-	<meta name="twitter:url" content="" />
-	<meta name="twitter:card" content="" />
-
-	<!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
+	<title>{{ site.title }}</title>
+	<meta name="description" content="{{ site.description }}">
+	<meta property="og:title" content="{{ site.title }}">
+	<meta property="og:description" content="{{ site.description }}">
+	<meta property="og:url" content="{{ site.url }}">
 	<link rel="shortcut icon" href="images/favicon.ico">
-
-	<link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,400i,700" rel="stylesheet">
-	
-	<style>
-		body {
-			--primary-color: #{{site.primary}};
-			--primary-hover-color: #{{site.primary_hover}};
-			--color-1: #{{site.color_1}};
-			--color-2: #{{site.color_2}};
-			--color-3: #{{site.color_3}};
-			--color-4: #{{site.color_4}};
-			--color-5: #{{site.color_5}};
-			--color-6: #{{site.color_6}};
-		}
-	</style>
-
-	<!-- Animate.css -->
-	<link rel="stylesheet" href="css/animate.css">
-	<!-- Icomoon Icon Fonts-->
-	<link rel="stylesheet" href="css/icomoon.css">
-	<!-- Bootstrap  -->
-	<link rel="stylesheet" href="css/bootstrap.css">
-	<!-- Flexslider  -->
-	<link rel="stylesheet" href="css/flexslider.css">
-	<!-- Theme style  -->
-	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 	<link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body>
+<main class="page">
 
-	<!-- Modernizr JS -->
-	<script src="js/modernizr-2.6.2.min.js"></script>
-	<!-- FOR IE9 below -->
-	<!--[if lt IE 9]>
-	<script src="js/respond.min.js"></script>
-	<![endif]-->
+	<header class="intro">
+		<h1>{{ site.name }}<span>{{ site.role }}</span></h1>
+		<p class="links">
+			{% for contact in site.contact_list %}<a href="{{ contact.url }}">{{ contact.title }}</a>
+			{% endfor %}
+		</p>
+		<p class="headline">{{ site.about_header }}</p>
+		<p>{{ site.about_content }}</p>
+	</header>
 
-	</head>
-	<body>
-		
-	<!-- 사이드바 -->
-	<div id="colorlib-page">
-		<div class="container-wrap">
-		<a href="#" class="js-colorlib-nav-toggle colorlib-nav-toggle" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar"><i></i></a>
-		<aside id="colorlib-aside" role="complementary" class="border js-fullheight">
-			<div class="text-center">
-				<div class="author-img" style="background-image: url( {{ site.profile_image }} )"></div>	<!-- 프로필 이미지 -->
-				<h1 id="colorlib-logo"><a href="index.html">{{ site.name }}</a></h1>
-				<span class="position"><a href="#">{{ site.description }}</a></span>
-			</div>
-			<nav id="colorlib-main-menu" role="navigation" class="navbar">
-				<div id="navbar" class="collapse">
-					<ul>
-						<li><a href="#" data-nav-section="about">About</a></li>
-						<li><a href="#" data-nav-section="skills">Tech Skills</a></li>
-						<li><a href="#" data-nav-section="experience">Career</a></li>
-						<li><a href="#" data-nav-section="work">Project</a></li>
-						<li><a href="#" data-nav-section="education">Education</a></li>
-						<li><a href="#" data-nav-section="contact">Contact</a></li>
-					</ul>
-				</div>
-			</nav>
-
-			<div class="colorlib-footer">
+	<section>
+		<h2>{{ site.career_meta }}</h2>
+		<div>
+			{% for career in site.career_list %}
+			<article>
+				<h3>{{ career.name }}<time>{{ career.date }}</time></h3>
+				<p class="summary">{{ career.summary }}</p>
 				<ul>
-					<li><a href="https://github.com/jichang-lee" target="_blank">Github <i class="icon-github"></i></a></li>
-					<br>
-					<li><a href="https://zcxang.tistory.com" target="_blank">Blog <i class="icon-blogger"></i></a></li>
-
+					{% for item in career.items %}<li>{{ item }}</li>
+					{% endfor %}
 				</ul>
-			</div>
+			</article>
+			{% endfor %}
+		</div>
+	</section>
 
-		</aside>
-
-		<div id="colorlib-main" class="pf">
-
-			<section class="pf-section" data-section="about">
-				<h2 class="pf-title">{{ site.about_meta }}</h2>
-				<p class="pf-about">{{ site.about_content }}</p>
-			</section>
-
-			<section class="pf-section" data-section="skills">
-				<h2 class="pf-title">{{ site.tech_meta }}</h2>
-				<dl class="pf-skills">
-					{% for tech in site.tech_list %}
-					<div><dt>{{ tech.name }}</dt><dd>{{ tech.items }}</dd></div>
+	<section>
+		<h2>{{ site.project_meta }}</h2>
+		<div>
+			{% for project in site.project_list %}
+			<article>
+				<h3>{{ project.name }}<time>{{ project.date }}</time></h3>
+				<p class="summary">{{ project.summary }}</p>
+				<ul>
+					{% for item in project.items %}<li>{{ item }}</li>
 					{% endfor %}
-				</dl>
-			</section>
+				</ul>
+				<p class="stack">{{ project.stack }}</p>
+			</article>
+			{% endfor %}
+		</div>
+	</section>
 
-			<section class="pf-section" data-section="experience">
-				<h2 class="pf-title">{{ site.career_meta }}</h2>
-				{% for career in site.career_list %}
-				<article class="pf-item">
-					<header><h3>{{ career.name }}</h3><span class="pf-date">{{ career.date }}</span></header>
-					<p class="pf-summary">{{ career.summary }}</p>
-					<ul>
-						{% for item in career.items %}<li>{{ item }}</li>
-						{% endfor %}
-					</ul>
-				</article>
-				{% endfor %}
-			</section>
+	<section>
+		<h2>{{ site.tech_meta }}</h2>
+		<dl>
+			{% for tech in site.tech_list %}<div><dt>{{ tech.name }}</dt><dd>{{ tech.items }}</dd></div>
+			{% endfor %}
+		</dl>
+	</section>
 
-			<section class="pf-section" data-section="work">
-				<h2 class="pf-title">{{ site.project_meta }}</h2>
-				{% for project in site.project_list %}
-				<article class="pf-item">
-					<header><h3>{{ project.name }}</h3></header>
-					<p class="pf-summary">{{ project.summary }}</p>
-					<ul>
-						{% for item in project.items %}<li>{{ item }}</li>
-						{% endfor %}
-					</ul>
-					<p class="pf-stack">{{ project.stack }}</p>
-				</article>
-				{% endfor %}
-			</section>
+	<section>
+		<h2>{{ site.edu_meta }}</h2>
+		<div class="compact">
+			{% for edu in site.edu_list %}
+			<article>
+				<h3>{{ edu.title }}<time>{{ edu.date }}</time></h3>
+				<p class="summary">{{ edu.subtitle }}</p>
+			</article>
+			{% endfor %}
+		</div>
+	</section>
 
-			<section class="pf-section" data-section="education">
-				<h2 class="pf-title">{{ site.edu_meta }}</h2>
-				{% for edu in site.edu_list %}
-				<article class="pf-item pf-edu">
-					<header><h3>{{ edu.title }}</h3><span class="pf-date">{{ edu.date }}</span></header>
-					<p class="pf-summary">{{ edu.subtitle }}</p>
-				</article>
-				{% endfor %}
-			</section>
-
-			<section class="pf-section" data-section="contact">
-				<h2 class="pf-title">{{ site.contact_meta }}</h2>
-				<p class="pf-contact">
-					{% for contact in site.contact_list %}<a href="{{ contact.url }}">{{ contact.title }}</a>
-					{% endfor %}
-				</p>
-			</section>
-
-		</div><!-- end:colorlib-main -->
-	</div><!-- end:container-wrap -->
-	</div><!-- end:colorlib-page -->
-
-	<!-- jQuery -->
-	<script src="js/jquery.min.js"></script>
-	<!-- jQuery Easing -->
-	<script src="js/jquery.easing.1.3.js"></script>
-	<!-- Bootstrap -->
-	<script src="js/bootstrap.min.js"></script>
-	<!-- Waypoints -->
-	<script src="js/jquery.waypoints.min.js"></script>
-	<!-- Flexslider -->
-	<script src="js/jquery.flexslider-min.js"></script>
-	<!-- hyunew carousel -->
-	<script src="js/hyunew.carousel.min.js"></script>
-	<!-- Counters -->
-	<script src="js/jquery.countTo.js"></script>
-	<!-- MAIN JS -->
-	<script src="js/main.js"></script>
-
-	</body>
+</main>
+</body>
 </html>
-
