@@ -16,6 +16,7 @@
 <main class="page">
 
 	<header class="intro">
+		<img class="photo" src="{{ site.profile_image }}" alt="{{ site.name }} 사진" width="108" height="144">
 		<h1>{{ site.name }}<span>{{ site.role }}</span></h1>
 		<p class="links">
 			{% for contact in site.contact_list %}<a href="{{ contact.url }}">{{ contact.title }}</a>
