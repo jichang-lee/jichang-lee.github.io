@@ -36,7 +36,7 @@ about_content: >-
   숙박 예약 플랫폼에서 예약·결제·정산과 외부 숙소 14,000여 개의 연동·검색을 개발하고 있습니다. <br>
   병원 인프라 운영으로 시작해, 기능 구현뿐 아니라 배포와 장애 대응까지 함께 고민합니다. <br>
   기획자·고객과 직접 소통하며 문제를 풀어 왔고, 유지보수 고객 만족도를 3점에서 4.5점으로 높였습니다. <br>
-  최근에는 여러 AI 에이전트를 역할별로 나누고 교차 검증하는 개발 방식을 실무에 적용하고 있습니다. <br>
+  최근에는 AI로 PR 리뷰 같은 반복 업무를 자동화하고, 설계와 검증 기준은 직접 정해 결과까지 책임지며 일하고 있습니다. <br>
 #  🐣 <strong>안녕하세요. 과정에서 깨달음을 얻는것을 좋아하는 신입 백엔드 개발자, 이지창입니다.</strong> <br>
 #  다양한 것을 보고 경험하는 것을 좋아하고 새로움에 있어서 항상 재미와 흥미를 가지고 있습니다.<br>
 #  자신이 하고 있는 것에 대해 자신감과 애정을 갖고있습니다. 비즈니스 및 개발을 수행할 때 코딩도 중요하지만,<br>
@@ -95,7 +95,6 @@ tech_infra: Infra - AWS (EKS · Lambda · SQS · Kinesis · S3 · RDS) , Docker 
 tech_test: Test - JUnit5 , Testcontainers , k6
 tech_frontend: Frontend - JavaScript , Vue3 Composition API
 tech_ai: AI - Claude Code , Codex , Orca (멀티 에이전트 오케스트레이션) , MCP
-tech_ai_usage: <strong>AI 활용 방식</strong> <br> * 작업을 이슈 단위로 나눠 여러 에이전트가 독립된 워크트리에서 병렬로 개발 <br> * 구현과 리뷰를 서로 다른 모델(Claude ↔ Codex)에 맡겨 교차 검증 <br> * 이슈 생성부터 PR·리뷰까지 반복 업무를 공용 스킬 17종으로 표준화 <br> ➡️ 설계 결정과 머지 기준은 직접 정하고, 결제·데이터 변경은 교차 리뷰 필수로 운영
 
 # Project
 #project_meta: My Work
@@ -177,7 +176,7 @@ career_header: Work Career
 career_list:
 - name: 주식회사 알챗
   date: 2026-02-01 ~ ing
-  content: <strong>숙박 예약 플랫폼 (Backend / 운영)</strong> <br> * 수수료 부담 주체를 이용자 → 점주로 이관하며 결제·환불·정산 산식 전면 재설계 <br> ➡️ 이용자 수수료 10% 제거 및 숙소별 차등 요율 도입, 결제 시점 요율 스냅샷 기준 정산으로 과환불 차단 <br> ➡️ 운영 정산 18건 신·구 정책 혼재 구간 전수 대조 (manager·admin 18/18 일치) <br> * 숙박 CMS(WingsCMS) 예약·재고·요금 연동 및 객실 자동판매 배치 구축 <br> * CMS 예약 확정 실패 감지 시 주문 전체 취소·전액 환불 자동화 <br> * Redis 락·조건부 UPDATE·Toss 멱등키로 중복 환불·쿠폰 이중 소진 차단 <br> ➡️ 로컬 k6 최대 1,000명 동시 결제에서 재고·쿠폰 정합성 검증 <br> * 리뷰 작성부터 포인트·응모권 지급까지 자동화한 리뷰 이벤트 백엔드 구현 <br> ➡️ 퇴실 후 확정, 예약 취소 시 자동 회수로 부정 적립 방지 <br><br> <strong>통합 인증 · 제휴 커머스 연동</strong> <br> * 멀티서비스 확장을 위한 Spring Authorization Server 기반 OAuth2/PKCE 통합 인증 서버 신규 구축 <br> * Cafe24 SSO 및 서비스별 회원 식별자 매핑 체계 구현 <br> * Cafe24와 자사 포인트·쿠폰 원장을 연결하는 로열티 연동 서비스 구현 <br> ➡️ Outbox·SQS·상태머신으로 양방향 동기화의 멱등 처리·재시도·수동 검토 흐름 구축 <br><br> <strong>인프라 · 테스트 환경</strong> <br> * RDS Blue/Green 전환으로 MariaDB 업그레이드, 실측 다운타임 12초 <br> * 운영 EKS 1.32 → 1.34 업그레이드, 사용자 대면 무중단 유지 <br> * CDC 파이프라인(DMS · Kinesis · Lambda · Elasticsearch) 운영 및 도메인 전환 대응 <br> ➡️ 운영 콘솔에만 반영돼 있던 Lambda 코드를 저장소와 동기화해 형상 불일치 해소 <br> * Testcontainers(MariaDB·Redis·Elasticsearch) 기반 E2E 환경 구축 <br> ➡️ Flyway 마이그레이션 12종의 스키마 반영 결과를 실 DB에서 자동 검증
+  content: <strong>숙박 예약 플랫폼 (Backend / 운영)</strong> <br> * 수수료 부담 주체를 이용자 → 점주로 이관하며 결제·환불·정산 산식 전면 재설계 <br> ➡️ 이용자 수수료 10% 제거 및 숙소별 차등 요율 도입, 결제 시점 요율 스냅샷 기준 정산으로 과환불 차단 <br> ➡️ 운영 정산 18건 신·구 정책 혼재 구간 전수 대조 (manager·admin 18/18 일치) <br> * 숙박 CMS(WingsCMS) 예약·재고·요금 연동 및 객실 자동판매 배치 구축 <br> * CMS 예약 확정 실패 감지 시 주문 전체 취소·전액 환불 자동화 <br> * Redis 락·조건부 UPDATE·Toss 멱등키로 중복 환불·쿠폰 이중 소진 차단 <br> ➡️ 로컬 k6 최대 1,000명 동시 결제에서 재고·쿠폰 정합성 검증 <br> * 리뷰 작성부터 포인트·응모권 지급까지 자동화한 리뷰 이벤트 백엔드 구현 <br> ➡️ 퇴실 후 확정, 예약 취소 시 자동 회수로 부정 적립 방지 <br><br> <strong>통합 인증 · 제휴 커머스 연동</strong> <br> * 멀티서비스 확장을 위한 Spring Authorization Server 기반 OAuth2/PKCE 통합 인증 서버 신규 구축 <br> * Cafe24 SSO 및 서비스별 회원 식별자 매핑 체계 구현 <br> * Cafe24와 자사 포인트·쿠폰 원장을 연결하는 로열티 연동 서비스 구현 <br> ➡️ Outbox·SQS·상태머신으로 양방향 동기화의 멱등 처리·재시도·수동 검토 흐름 구축 <br><br> <strong>인프라 · 테스트 환경</strong> <br> * RDS Blue/Green 전환으로 MariaDB 업그레이드, 실측 다운타임 12초 <br> * 운영 EKS 1.32 → 1.34 업그레이드, 사용자 대면 무중단 유지 <br> * CDC 파이프라인(DMS · Kinesis · Lambda · Elasticsearch) 운영 및 도메인 전환 대응 <br> ➡️ 운영 콘솔에만 반영돼 있던 Lambda 코드를 저장소와 동기화해 형상 불일치 해소 <br> * Testcontainers(MariaDB·Redis·Elasticsearch) 기반 E2E 환경 구축 <br> ➡️ Flyway 마이그레이션 12종의 스키마 반영 결과를 실 DB에서 자동 검증 <br> * PR 리뷰부터 머지, 배포 결과 확인까지 이어지는 자동화 도구 구축
   color: color-2
   icon: icon-pen2
   animation: fadeInLeft
