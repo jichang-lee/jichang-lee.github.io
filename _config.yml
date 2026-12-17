@@ -75,8 +75,15 @@ project_list:
   - "숙소별 수수료율을 적용하고 결제 시점의 요율로 정산해 과환불 방지"
   - "신·구 정책이 섞인 운영 정산 18건을 모두 대조해 금액 일치 확인"
   - "Redis 락과 Toss 멱등키로 중복 환불과 쿠폰 이중 사용 차단. 로컬 k6로 <strong>최대 1,000명 동시 결제</strong> 검증"
-  - "숙박 CMS(WingsCMS)와 예약, 재고, 요금 연동. 예약 확정에 실패하면 자동 취소 후 전액 환불"
   stack: Spring Boot, JPA, MariaDB, Redis, Toss Payments
+- name: 숙박 CMS 연동과 객실 자동판매
+  date: 2026.02 - 현재
+  summary: 호텔이 쓰는 객실 관리 시스템(WingsCMS)과 알챗의 예약, 재고, 요금을 맞추는 기능
+  items:
+  - "CMS가 보내는 날짜별 재고와 요금을 반영하고, 알챗의 예약과 취소를 CMS로 전송"
+  - "CMS에서 예약 확정에 실패하면 주문을 <strong>자동 취소하고 전액 환불</strong>"
+  - "CMS를 쓰지 않는 숙소는 요일별 요금표로 판매 정보를 자동 생성하는 배치 개발"
+  stack: Spring Boot, Spring Batch, MariaDB, SQS
 - name: 통합 인증 서버와 제휴 커머스 연동
   date: 2026.05 - 2026.08
   summary: 알챗을 포함한 여러 서비스가 하나의 계정을 쓰기 위한 인증 서버와 혜택 연동
