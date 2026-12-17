@@ -49,7 +49,7 @@ about_services: # 형식에 맞추어 항목 추가
   name: Backend
 - icon: icon-data
   name: Data
-- icon: icon-server
+- icon: icon-cloud3
   name: Infra
 - icon: icon-lightbulb
   name: AI
