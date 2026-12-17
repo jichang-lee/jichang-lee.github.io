@@ -106,8 +106,8 @@
 								<div class="col-md-12">
 									<div class="about-desc">
 										<span class="heading-meta">{{ site.about_meta }}</span>
-										<h2 class="colorlib-heading">{{ site.about_header }}</h2>
-										<p><strong>{{ site.about_introduce }}</strong></p> 
+										{% if site.about_header and site.about_header != "" %}<h2 class="colorlib-heading">{{ site.about_header }}</h2>{% endif %}
+										{% if site.about_introduce %}<p><strong>{{ site.about_introduce }}</strong></p>{% endif %} 
 										<p>{{ site.about_content }}</p>
 									</div>
 								</div>
