@@ -173,18 +173,12 @@ tech_frontend: Frontend - JavaScript , Vue3 Composition API
 
 
 # Career
-carerr_meta: career
+career_meta: career
 career_header: Work Career
 career_list:
-- name: 의정부 을지대학교병원
-  date: 2020.08 ~ 2022.08
-  content: <strong>의정부 을대학교병원 운영 인프라팀 </strong> <br> * 가상화 Virtual Machine 운영 관리자 <br> * 그룹웨어 전자결재 유형 수정및 개발<br> * 보안 관리 (사용자 website 접근& 프로그램 라이선스 허용/차단 , network IP 할당 및 관리)<br> * 로컬PC & 병원 솔루션 장비 관리 및 정비
-  color: color-2
-  icon: icon-pen2
-  animation: fadeInLeft
-- name: (주)제이랩
-  date: 2023.08 ~ 2023.11 (인턴)
-  content: <strong>웹 프로젝트 수행 및 커스터마이징 개발 (Front)</strong><br> * 글로벌 사업 확장으로 인한 신규 개발<br> * 주문상품,결제내역 조회, CS 1:1 문의 등  <br> <br>클라이언트 기획자와 꾸준히 소통하여 아이디어 공유 및 기존 요구사항 개선 경험
+- name: 주식회사 알챗
+  date: 2026-02-01 ~ ing
+  content: <strong>숙박 예약 플랫폼 (Backend / 운영)</strong> <br> * 수수료 부담 주체를 이용자 → 점주로 이관하며 결제·환불·정산 산식 전면 재설계 <br> ➡️ 이용자 수수료 10% 제거 및 숙소별 차등 요율 도입, 결제 시점 요율 스냅샷 기준 정산으로 과환불 차단 <br> ➡️ 운영 정산 18건 신·구 정책 혼재 구간 전수 대조 (manager·admin 18/18 일치) <br> * 숙박 CMS(WingsCMS) 예약·재고·요금 연동 및 객실 자동판매 배치 구축 <br> * CMS 예약 확정 실패 감지 시 주문 전체 취소·전액 환불 자동화 <br> * Redis 락·조건부 UPDATE·Toss 멱등키로 중복 환불·쿠폰 이중 소진 차단 <br> ➡️ 로컬 k6 최대 1,000명 동시 결제에서 재고·쿠폰 정합성 검증 <br><br> <strong>통합 인증 · 제휴 커머스 연동</strong> <br> * 멀티서비스 확장을 위한 Spring Authorization Server 기반 OAuth2/PKCE 통합 인증 서버 신규 구축 <br> * Cafe24 SSO 및 서비스별 회원 식별자 매핑 체계 구현 <br> * Cafe24와 자사 포인트·쿠폰 원장을 연결하는 로열티 연동 서비스 구현 <br> ➡️ Outbox·SQS·상태머신으로 양방향 동기화의 멱등 처리·재시도·수동 검토 흐름 구축 <br><br> <strong>인프라 · 테스트 환경</strong> <br> * RDS Blue/Green 전환으로 MariaDB 업그레이드, 실측 다운타임 12초 <br> * 운영 EKS 1.32 → 1.34 업그레이드, 사용자 대면 무중단 유지 <br> * CDC 파이프라인(DMS · Kinesis · Lambda · Elasticsearch) 운영 및 도메인 전환 대응 <br> ➡️ 운영 콘솔에만 반영돼 있던 Lambda 코드를 저장소와 동기화해 형상 불일치 해소 <br> * Testcontainers(MariaDB·Redis·Elasticsearch) 기반 E2E 환경 구축 <br> ➡️ Flyway 마이그레이션 12종의 스키마 반영 결과를 실 DB에서 자동 검증
   color: color-2
   icon: icon-pen2
   animation: fadeInLeft
@@ -194,9 +188,15 @@ career_list:
   color: color-2
   icon: icon-pen2
   animation: fadeInLeft
-- name: 주식회사 알챗
-  date: 2026-02-01 ~ ing
-  content: <strong>숙박 예약 플랫폼 (Backend / 운영)</strong> <br> * 수수료 부담 주체를 이용자 → 점주로 이관하며 결제·환불·정산 산식 전면 재설계 <br> ➡️ 이용자 수수료 10% 제거 및 숙소별 차등 요율 도입, 결제 시점 요율 스냅샷 기준 정산으로 과환불 차단 <br> ➡️ 운영 정산 18건 신·구 정책 혼재 구간 전수 대조 (manager·admin 18/18 일치) <br> * 숙박 CMS(WingsCMS) 예약·재고·요금 연동 및 객실 자동판매 배치 구축 <br> * CMS 예약 확정 실패 감지 시 주문 전체 취소·전액 환불 자동화 <br> * Redis 락·조건부 UPDATE·Toss 멱등키로 중복 환불·쿠폰 이중 소진 차단 <br> ➡️ 로컬 k6 최대 1,000명 동시 결제에서 재고·쿠폰 정합성 검증 <br><br> <strong>통합 인증 · 제휴 커머스 연동</strong> <br> * 멀티서비스 확장을 위한 Spring Authorization Server 기반 OAuth2/PKCE 통합 인증 서버 신규 구축 <br> * Cafe24 SSO 및 서비스별 회원 식별자 매핑 체계 구현 <br> * Cafe24와 자사 포인트·쿠폰 원장을 연결하는 로열티 연동 서비스 구현 <br> ➡️ Outbox·SQS·상태머신으로 양방향 동기화의 멱등 처리·재시도·수동 검토 흐름 구축 <br><br> <strong>인프라 · 테스트 환경</strong> <br> * RDS Blue/Green 전환으로 MariaDB 업그레이드, 실측 다운타임 12초 <br> * 운영 EKS 1.32 → 1.34 업그레이드, 사용자 대면 무중단 유지 <br> * CDC 파이프라인(DMS · Kinesis · Lambda · Elasticsearch) 운영 및 도메인 전환 대응 <br> ➡️ 운영 콘솔에만 반영돼 있던 Lambda 코드를 저장소와 동기화해 형상 불일치 해소 <br> * Testcontainers(MariaDB·Redis·Elasticsearch) 기반 E2E 환경 구축 <br> ➡️ Flyway 마이그레이션 12종의 스키마 반영 결과를 실 DB에서 자동 검증
+- name: (주)제이랩
+  date: 2023.08 ~ 2023.11 (인턴)
+  content: <strong>웹 프로젝트 수행 및 커스터마이징 개발 (Front)</strong><br> * 글로벌 사업 확장으로 인한 신규 개발<br> * 주문상품,결제내역 조회, CS 1:1 문의 등  <br> <br>클라이언트 기획자와 꾸준히 소통하여 아이디어 공유 및 기존 요구사항 개선 경험
+  color: color-2
+  icon: icon-pen2
+  animation: fadeInLeft
+- name: 의정부 을지대학교병원
+  date: 2020.08 ~ 2022.08
+  content: <strong>의정부 을지대학교병원 운영 인프라팀 </strong> <br> * 가상화 Virtual Machine 운영 관리자 <br> * 그룹웨어 전자결재 유형 수정및 개발<br> * 보안 관리 (사용자 website 접근& 프로그램 라이선스 허용/차단 , network IP 할당 및 관리)<br> * 로컬PC & 병원 솔루션 장비 관리 및 정비
   color: color-2
   icon: icon-pen2
   animation: fadeInLeft
@@ -229,10 +229,6 @@ contact_header: Contact
 contact_list:
 - title: jccc23@naver.com
   icon: icon-globe-outline
-- title: +82 10 5165 0048
-  icon: icon-phone
-- title: 경기도 의정부시 호원동
-  icon: icon-map
 
 #contact_message: <em>연락해주셔서 감사합니다.</em> 24시간이내에 회신드리도록 하겠습니다. :)
 
