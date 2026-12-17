@@ -1,4 +1,4 @@
-title: jichang portfolio
+title: 이지창 | 백엔드 개발자
 name: JICHANG LEE
 email: jccc23@naver.com
 description: >-
@@ -10,7 +10,7 @@ url: "https://jichang-lee.github.io"
 
 
 # profile 이미지
-profile_image: images/profile1.png
+profile_image: images/profile.jpg
 
 
 
@@ -28,207 +28,112 @@ color_6: CF94D8
 
 # About
 about_meta: About Me
-about_header: ""
-#about_introduce: >-
-  
 about_content: >-
   <strong>비즈니스에 깊이 스며들어, 끝까지 검증하는 백엔드 개발자 이지창입니다.</strong> <br>
-  숙박 예약 플랫폼에서 예약·결제·정산과 외부 숙소 14,000여 개의 연동·검색을 개발하고 있습니다. <br>
-  병원 인프라 운영으로 시작해, 기능 구현뿐 아니라 배포와 장애 대응까지 함께 고민합니다. <br>
-  기획자·고객과 직접 소통하며 문제를 풀어 왔고, 유지보수 고객 만족도를 3점에서 4.5점으로 높였습니다. <br>
-  최근에는 AI로 PR 리뷰 같은 반복 업무를 자동화하고, 설계와 검증 기준은 직접 정해 결과까지 책임지며 일하고 있습니다. <br>
-#  🐣 <strong>안녕하세요. 과정에서 깨달음을 얻는것을 좋아하는 신입 백엔드 개발자, 이지창입니다.</strong> <br>
-#  다양한 것을 보고 경험하는 것을 좋아하고 새로움에 있어서 항상 재미와 흥미를 가지고 있습니다.<br>
-#  자신이 하고 있는 것에 대해 자신감과 애정을 갖고있습니다. 비즈니스 및 개발을 수행할 때 코딩도 중요하지만,<br>
-#  비즈니스를 확실히 이해하고 애정을 갖는게 많이 중요하다고 생각합니다 !
-#  사람들과 소통하는 것을 좋아합니다. 새로운 환경에 있어서 사람들과 서로 흥미거리를 공유하고 친밀감을 가지려
-#  노력하는 편 입니다. <br> 자연스럽게 대화가 유연해지고 개발자&비개발자 모두 원활하게 소통할 수 있도록 존중하는 마음가짐을 가지고 있습니다.
-
-about_services: # 형식에 맞추어 항목 추가
-- icon: icon-code
-  name: Backend
-- icon: icon-data
-  name: Data
-- icon: icon-cloud3
-  name: Infra
-- icon: icon-lightbulb
-  name: AI
-
-##about_box_content: 괜찮은 문구 <br>박스 색바꾸는 yml파일에 추가 <br><br><br>야물파일로 변환 <strong>의뢰</strong>의뢰
-##about_box_button:
-##  link: #
-##  name: sample
+  숙박 예약 플랫폼 알챗에서 예약, 결제, 정산과 외부 숙소 14,000여 개의 연동과 검색을 개발하고 있습니다. <br>
+  병원 인프라 운영으로 일을 시작해서 지금도 배포와 장애 대응을 함께 맡고 있습니다. <br>
+  기획자나 고객과 직접 이야기하며 일해 왔고, 유지보수하던 사이트의 고객 만족도를 3점에서 4.5점으로 올렸습니다. <br>
+  PR 리뷰처럼 반복되는 일은 AI로 자동화하고, 설계와 검증 기준은 직접 정합니다.
 
 
-# Tech  skill
-tech_meta: TECH SKILLS
-tech_header: "The Skills that I can do"
-tech_content: 저는 이런 것을 할 수 있습니다. 
-#tech_list: # 형식에 맞추어 항목 추가
-#- name: JAVA
-#  color: color-1
-#  animation: fadeInLeft
-#  percent: 60
-#  mark: 60
-#  content: JAVA 기초와 객제 지향 언어의 기본적인 문법 & 자료구조 및 알고리즘을 자바로 공부하고있습니다.<br>
-#- name: Spring Boot
-#  color: color-2
-#  animation: fadeInRight
-#  percent: 60
-#  mark: 60
-#  content: Spring Boot 웹 프로젝트 경험으로 Spring의 전반적인 구조에 대해서 이해하고 있습니다.<br>
-#- name: AWS
-#  color: color-3
-#  animation: fadeInLeft
-#  percent: 20
-#  mark: 20
-#  content: AWS EC2를 사용하여 자동화 배포를 한 경험이 있습니다.
-#- name: Github
-#  color: color-4
-#  animation: fadeInRight
-#  percent: 30
-#  mark: 30
-#  content: 모든 프로젝트를 github를 통해 소스 코드를 관리하였습니다. 협업 당시에는 gitlab 를 사용하였고, 실제 서비스 배포할 때 merge request,PR 등 어떤 방식으로 반영하는지에 대한 구조를 습득하고 이해하였습니다.
-tech_backend: Backend - Java , Kotlin , Spring Boot , JPA + QueryDSL
-tech_data: Data - MariaDB , Redis , Elasticsearch , DynamoDB , Flyway
-tech_infra: Infra - AWS (EKS · Lambda · SQS · Kinesis · S3 · RDS) , Docker , Kubernetes , GitHub Actions
-tech_test: Test - JUnit5 , Testcontainers , k6
-tech_frontend: Frontend - JavaScript , Vue3 Composition API
-tech_ai: AI - Claude Code , Codex , Orca (멀티 에이전트 오케스트레이션) , MCP
-
-# Project
-#project_meta: My Work
-#project_header: PROJECT
-#project_introduce:
-##project_load_more: 앞으로 더 많은 프로젝트가 추가될 예정입니다.    # 더보기 내용
-#project_load_more_url: #
-# project_my_name: 개인 프로젝트
-
-# project_my: # 형식에 맞추어 항목 추가
-# # - background_url: images/spring.png
-# #   animation: fadeInLeft
-# #   name: Spring WEB site
-# #   description: Spring Framework를 활용한 웹사이트 제작 프로젝트 입니다.
-# #   detail_url: #
-# #   readmore_url: #
-
-# - background_url: images/main1.jpg
-#   animation: fadeInLeft
-#   name: DEV blog
-#   description: 준비중
-#   detail_url: 
-#   readmore_url: #
-
-# project_team_name: 팀 프로젝트
-# project_team: # 형식에 맞추어 항목 추가
-# - background_url: images/groupware3.jpg
-#   animation: fadeInRight
-#   name: Groupware(2022.04)
-#   description: 동네 지구대에서 쓸법한 프로젝트입니다.<br> 공지사항 및 캘린더를 통해 서로의 이슈를 확인하고 특정 사건을 확인합니다.
-#   detail_url: https://github.com/jichang-lee/Groupware-Project
-
-# - background_url: images/mixtape4.png
-#   animation: fadeInRight
-#   name: Mixtape Seoul(2022.03)
-#   description: 모방하여 팀 프로젝트를 진행하였으며 , 음악 제작을 위한 디지털 믹스테이프를 판매, 제공하는 아티스트 타겟 쇼핑몰 프로젝트 입니다.
-#   detail_url: https://github.com/jichang-lee/Mixtape-shopping
-
-#project_business_name: Business
-#project_business: # 형식에 맞추어 항목 추가
-#- background_url: images/my_business.PNG
-#  animation: fadeInTop
-#  name: 인프런강의(2021~)
-#  description: >-
-#    취준과 대학원진학을 동시에 했을때 많은 곳에서 github 주소뿐만아니라 개발 블로그주소도 요청하는데가 많았다.(물론 필수는 아니였지만)
-#    또한 교육기관(멋쟁이사자처럼,네이버 부스트 캠프, 소마등)에서도 마찬가지이다. 현재 프로그래밍의 중요도가 올라가고있으며 초등학생부터 의무교육을 시작한다고 한다.
-#    많은 비전공자들이 뒤늦게 프로그래밍을 시작하고 있다. 열심히 배우고 지원할려니 개발 블로그를 요청한다... 프로그래밍을 시작할때 알았다면 얼마나 좋았을까.
-#    공부하면서 블로그 내용을 채웠으면 참 좋았을것이다. 이런 흐름을 캐치하여 나는 개발자다운 블로그인 깃헙블로그를 만드는 짧은 강의를 만들었다.
-#  detail_url: #
-#  readmore_url: #
+# Tech skill
+tech_meta: Tech Skills
+tech_list: # 형식에 맞추어 항목 추가
+- name: Backend
+  items: "Java, Kotlin, Spring Boot, JPA, QueryDSL"
+- name: Data
+  items: "MariaDB, Redis, Elasticsearch, DynamoDB, Flyway"
+- name: Infra
+  items: "AWS (EKS, Lambda, SQS, Kinesis, S3, RDS), Docker, Kubernetes, GitHub Actions"
+- name: Test
+  items: "JUnit5, Testcontainers, k6"
+- name: Frontend
+  items: "JavaScript, Vue3"
+- name: AI
+  items: "Claude Code, Codex, Orca (멀티 에이전트 오케스트레이션), MCP"
 
 
-## Experience
-#exp_meta: What have I achieved?
-#exp_header: What I Experienced
-#exp_content: 기술력 외에도 이러한 역량을 겸비하고 있습니다.
-#exp_services: # 형식에 맞추어 항목 추가
-#- name: 소통력
-#  color: color-2
-#  icon: icon-speech-bubble
-#  content: 개발은 협업으로 이루어지기에 소통 또한 중요하다고 생각합니다. 활발한 성격으로 소통에 능합니다.
-#- name: 습득력
-#  color: color-2
-#  icon: icon-lightbulb
-#  content: 다방면으로 호기심이 많아, 새로운 것을 마주할 때 흥미가 앞서있습니다.
-#- name: 책임감
-#  color: color-3
-#  icon: icon-book
-#  content: 맡은 일에 성실하게 처리하고 주어진 것에 대해 책임감을 갖고 임합니다.
-#exp_counters:
-#- name: project
-#  count: 3
-#  speed: 5000
-
-
-# Career
-career_meta: career
-career_header: Work Career
+# Career (최신순)
+career_meta: Career
 career_list:
 - name: 주식회사 알챗
-  date: 2026-02-01 ~ ing
-  content: <strong>숙박 예약 플랫폼 (Backend / 운영)</strong> <br> * 수수료 부담 주체를 이용자 → 점주로 이관하며 결제·환불·정산 산식 전면 재설계 <br> ➡️ 이용자 수수료 10% 제거 및 숙소별 차등 요율 도입, 결제 시점 요율 스냅샷 기준 정산으로 과환불 차단 <br> ➡️ 운영 정산 18건 신·구 정책 혼재 구간 전수 대조 (manager·admin 18/18 일치) <br> * 숙박 CMS(WingsCMS) 예약·재고·요금 연동 및 객실 자동판매 배치 구축 <br> * CMS 예약 확정 실패 감지 시 주문 전체 취소·전액 환불 자동화 <br> * Redis 락·조건부 UPDATE·Toss 멱등키로 중복 환불·쿠폰 이중 소진 차단 <br> ➡️ 로컬 k6 최대 1,000명 동시 결제에서 재고·쿠폰 정합성 검증 <br> * 리뷰 작성부터 포인트·응모권 지급까지 자동화한 리뷰 이벤트 백엔드 구현 <br> ➡️ 퇴실 후 확정, 예약 취소 시 자동 회수로 부정 적립 방지 <br><br> <strong>통합 인증 · 제휴 커머스 연동</strong> <br> * 멀티서비스 확장을 위한 Spring Authorization Server 기반 OAuth2/PKCE 통합 인증 서버 신규 구축 <br> * Cafe24 SSO 및 서비스별 회원 식별자 매핑 체계 구현 <br> * Cafe24와 자사 포인트·쿠폰 원장을 연결하는 로열티 연동 서비스 구현 <br> ➡️ Outbox·SQS·상태머신으로 양방향 동기화의 멱등 처리·재시도·수동 검토 흐름 구축 <br><br> <strong>인프라 · 테스트 환경</strong> <br> * RDS Blue/Green 전환으로 MariaDB 업그레이드, 실측 다운타임 12초 <br> * 운영 EKS 1.32 → 1.34 업그레이드, 사용자 대면 무중단 유지 <br> * CDC 파이프라인(DMS · Kinesis · Lambda · Elasticsearch) 운영 및 도메인 전환 대응 <br> ➡️ 운영 콘솔에만 반영돼 있던 Lambda 코드를 저장소와 동기화해 형상 불일치 해소 <br> * Testcontainers(MariaDB·Redis·Elasticsearch) 기반 E2E 환경 구축 <br> ➡️ Flyway 마이그레이션 12종의 스키마 반영 결과를 실 DB에서 자동 검증 <br> * PR 리뷰부터 머지, 배포 결과 확인까지 이어지는 자동화 도구 구축
-  color: color-2
-  icon: icon-pen2
-  animation: fadeInLeft
+  date: 2026.02 ~ 재직 중
+  summary: 숙박 예약 플랫폼 백엔드 개발과 운영
+  items:
+  - "예약, 결제, 정산과 외부 숙소 연동, 통합 인증 서버를 개발했습니다. 자세한 내용은 아래 프로젝트에 적었습니다."
+  - "리뷰 이벤트 백엔드를 개발했습니다. 포인트와 응모권은 퇴실 후에 확정하고, 예약을 취소하면 회수합니다."
+  - "RDS Blue/Green 방식으로 MariaDB를 업그레이드했습니다. <strong>실제 다운타임은 12초</strong>였습니다."
+  - "운영 EKS를 1.32에서 1.34로 <strong>서비스 중단 없이</strong> 올렸습니다."
+  - "Testcontainers로 E2E 테스트 환경을 만들고, PR 리뷰부터 배포 확인까지 자동화했습니다."
 - name: (주)포유소프트
   date: 2024.02 ~ 2025.08
-  content: <strong>모바일 앱 신규 프로젝트 (Backend)</strong> <br> * EntityManager 단 건 쿼리 및 처리를 <br>   queryDsl Bulk 연산과 동적 조건으로 최적화 및 API 응답속도 4s -> 1s 개선 <br> * FCM을 활용한 푸시 및 알림 기능 개발 <br> * 랭킹,뱃지 부여 등 로직 개발과 이를 자동화하는 스케줄러 및 배치 프로그램 설계 <br> * 크롤링을 활용한 회원 사업자 인증 프로세스 구현 <br> * 생물 분류군 카테고리 키 기반의 다중 생물종 조회 기능 개발 <br><br> <strong>가맹점 결제·정산 시스템 (Backend)</strong> <br> * PG 연동 가맹점의 일·월 정산 조회와 인보이스·송금 영수증 엑셀 자동 생성 개발 <br><br> <strong> 자격검정시험 사이트 운영개선 및 유지보수 </strong><br> * 합격자 발표 조회 로직 및 DB 프로시저 구현 <br> * 계정 찾기 오류 개선 <br> ➡️ 공공기관에서 발급받은 DI 값과 DB에 저장된 값이 불일치하여 발생한 이슈로 <br> 컬럼 사이즈 확장 , 기존 회원들은 안내페이지와 로그를 추가하여 DI 값 수정- 고객 만족도 향상 경험
-  color: color-2
-  icon: icon-pen2
-  animation: fadeInLeft
+  summary: 모바일 앱과 웹 서비스 백엔드 개발
+  items:
+  - "생물 탐사 기록 앱 지구사랑탐사대의 API를 개발했습니다. 단건으로 처리하던 쿼리를 QueryDSL 벌크 연산으로 바꿔 <strong>응답 시간을 4초에서 1초로</strong> 줄였습니다."
+  - "FCM 푸시, 랭킹과 뱃지 배치, 사업자 인증 기능을 만들었습니다."
+  - "PG 연동 가맹점의 일별, 월별 정산 조회와 인보이스, 송금 영수증 엑셀 생성 기능을 개발했습니다."
+  - "무대예술전문인 자격검정 사이트를 유지보수했습니다. 본인인증 값이 달라 계정을 찾지 못하던 문제를 해결하고, 합격자 조회 속도를 개선했습니다."
 - name: (주)제이랩
   date: 2023.08 ~ 2023.11 (인턴)
-  content: <strong>웹 프로젝트 수행 및 커스터마이징 개발 (Front)</strong><br> * 글로벌 사업 확장으로 인한 신규 개발<br> * 주문상품,결제내역 조회, CS 1:1 문의 등  <br> <br>클라이언트 기획자와 꾸준히 소통하여 아이디어 공유 및 기존 요구사항 개선 경험
-  color: color-2
-  icon: icon-pen2
-  animation: fadeInLeft
+  summary: 웹 프론트엔드 개발
+  items:
+  - "주문 상품, 결제 내역, 1:1 문의 화면을 개발하고 클라이언트 기획자와 요구사항을 조율했습니다."
 - name: 의정부 을지대학교병원
   date: 2020.08 ~ 2022.08
-  content: <strong>의정부 을지대학교병원 운영 인프라팀 </strong> <br> * 가상화 Virtual Machine 운영 관리자 <br> * 그룹웨어 전자결재 유형 수정및 개발<br> * 보안 관리 (사용자 website 접근& 프로그램 라이선스 허용/차단 , network IP 할당 및 관리)<br> * 로컬PC & 병원 솔루션 장비 관리 및 정비
-  color: color-2
-  icon: icon-pen2
-  animation: fadeInLeft
+  summary: 운영 인프라팀
+  items:
+  - "가상 머신, 네트워크 IP, 보안 정책을 관리하고 그룹웨어 전자결재 양식을 개발했습니다."
 
 
+# Project
+project_meta: Project
+project_list:
+- name: 알챗 (구 잠바구니) 예약, 결제, 정산
+  summary: 수수료를 이용자 대신 점주가 내도록 정책이 바뀌면서 결제, 환불, 정산 계산을 다시 설계했습니다.
+  items:
+  - "숙소마다 다른 수수료율을 적용하고, 결제 시점의 요율로 정산해 과환불을 막았습니다."
+  - "신·구 정책이 섞인 <strong>운영 정산 18건을 모두 대조</strong>해 금액이 일치하는 것을 확인했습니다."
+  - "Redis 락과 Toss 멱등키로 중복 환불과 쿠폰 이중 사용을 막고, 로컬 k6로 <strong>최대 1,000명 동시 결제</strong>를 검증했습니다."
+  - "숙박 CMS(WingsCMS)와 예약, 재고, 요금을 연동했습니다. 예약 확정에 실패하면 자동으로 취소하고 전액 환불합니다."
+  stack: "Spring Boot, JPA, MariaDB, Redis, Toss Payments"
+- name: 알챗 외부 숙소 연동과 통합 검색
+  summary: 자사 숙소와 외부 공급사 숙소 14,000여 개를 한 번에 검색할 수 있게 만들었습니다.
+  items:
+  - "숙소, 객실, 요금, 재고, 이미지를 수집하고 이후 변경은 웹훅과 SQS로 받아 반영합니다. 실패한 건은 재시도합니다."
+  - "숙소와 체크인 날짜별로 만든 <strong>검색 문서 약 133만 건</strong>을 Elasticsearch로 조회합니다."
+  - "검색이 느린 원인이 문서 본문을 읽는 비용인 것을 찾아 색인 필드만 읽도록 바꿨습니다. 로컬 1.5만 건 기준 전국 검색이 <strong>318ms에서 58ms로</strong> 줄었습니다."
+  stack: "Spring Boot, Elasticsearch, SQS, S3"
+- name: 알챗 통합 인증 서버와 제휴 커머스 연동
+  summary: 여러 서비스가 하나의 계정을 쓰도록 인증 서버를 새로 만들고, 외부 쇼핑몰과 회원 혜택을 연동했습니다.
+  items:
+  - "Spring Authorization Server로 OAuth2/PKCE 인증 서버를 만들고, 기존 회원 체계를 유지한 채 SSO로 전환했습니다."
+  - "Cafe24와 자사의 포인트, 쿠폰을 양쪽에서 맞추는 서비스를 개발했습니다. 같은 요청이 여러 번 와도 한 번만 반영하고, 자동으로 해결되지 않는 건은 사람이 확인하도록 넘깁니다."
+  stack: "Java 25, Spring Boot 4, PostgreSQL, SQS"
 
 
-# Education
+# Education (최신순)
 edu_meta: Education
-edu_header: Education
 edu_list:
-- title: UNIVERSITY
-  subtitle: 서일대학교 전기과
-  date: 2015.03 - 2016.02 (중퇴)
-  content: 1년 재학 후 군 입대를 하였고, 전공(전기)이 본인에게 맞지 않다고 판단하여 제대 후 자퇴하였습니다. 
-- title:  HIGH SCHOOL
-  subtitle: 의정부공업고등학교 <br>컴퓨터응용기계과
-  date: 2011.03 - 2014.02
-- title:  Academy
-  subtitle: 노원 그린컴퓨터 학원
-  date: 2022.11 - 2023.05
-  content: JAVA와 Spring Boot를 활용한 웹 백엔드 개발자 양성과정
-
-
+- title: 노원 그린컴퓨터학원
+  subtitle: Java, Spring Boot 웹 백엔드 개발자 양성과정
+  date: 2022.11 ~ 2023.05
+- title: 서일대학교
+  subtitle: 전기과 (중퇴)
+  date: 2015.03 ~ 2016.02
+- title: 의정부공업고등학교
+  subtitle: 컴퓨터응용기계과
+  date: 2011.03 ~ 2014.02
 
 
 # Contact
-contact_meta: Get in Touch
-contact_header: Contact
+contact_meta: Contact
 contact_list:
 - title: jccc23@naver.com
-  icon: icon-globe-outline
-
-#contact_message: <em>연락해주셔서 감사합니다.</em> 24시간이내에 회신드리도록 하겠습니다. :)
+  url: "mailto:jccc23@naver.com"
+- title: GitHub
+  url: https://github.com/jichang-lee
+- title: Blog
+  url: https://zcxang.tistory.com
 
 
 optional_front_matter:
