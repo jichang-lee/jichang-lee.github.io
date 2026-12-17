@@ -70,9 +70,9 @@ project_list:
   date: 2026.03 - 2026.06
   summary: 수수료를 이용자 대신 점주가 내도록 바꾸면서 결제, 환불, 정산 계산을 다시 설계
   items:
-  - "숙소별 수수료율을 적용하고, 결제 당시 요율로 정산해 정책 변경 뒤 과환불 방지"
+  - "숙소별 수수료율을 적용하고, 결제할 때 수수료 금액을 함께 저장해 정책이 바뀐 뒤에도 환불과 정산이 어긋나지 않게 함"
   - "신·구 정책이 섞인 운영 정산 18건을 결제 원본 데이터로 다시 계산해 <strong>18건 모두 일치</strong> 확인"
-  - "Redis 락과 Toss 멱등키로 중복 환불과 쿠폰 이중 사용 차단. k6 부하 테스트로 최대 1,000명 동시 결제 검증"
+  - "중복 환불과 쿠폰 이중 사용 차단. 재고 5개에 <strong>1,000명이 동시에 결제해도 5건만 성공</strong>하는 것을 부하 테스트로 확인"
   stack: Spring Boot, JPA, MariaDB, Redis, Toss Payments
 - name: 숙박 CMS 연동과 객실 자동판매
   date: 2026.02 - 2026.07
@@ -90,7 +90,7 @@ tech_list:
 - name: Backend
   items: Java, Kotlin, Spring Boot, JPA, QueryDSL, Spring Batch
 - name: Data
-  items: MariaDB, PostgreSQL, Redis, Elasticsearch, Flyway
+  items: MariaDB, Redis, Elasticsearch, Flyway
 - name: Infra
   items: AWS (EKS, SQS, S3, RDS), Docker, Kubernetes, GitHub Actions
 - name: Test
