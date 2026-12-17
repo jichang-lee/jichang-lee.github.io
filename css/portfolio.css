@@ -81,7 +81,32 @@ dt { flex: 0 0 92px; font-weight: 500; color: var(--title); }
   dt { flex-basis: 80px; }
 }
 
+@page { size: A4; margin: 13mm 14mm; }
+
 @media print {
+  body { font-size: 13.5px; line-height: 1.65; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .page { max-width: none; padding: 0; }
-  article { break-inside: avoid; }
+  .intro { padding-bottom: 18px; }
+  .intro h1 { font-size: 25px; }
+  .intro h1 span { font-size: 14px; }
+  .links { margin: 2px 0 14px; font-size: 12px; }
+  .links a[href^="http"]::after { content: " (" attr(href) ")"; }
+  .headline { font-size: 15.5px; margin-bottom: 5px; }
+  .photo { width: 96px; height: 128px; margin: 0 0 0 28px; }
+  section { grid-template-columns: 76px 1fr; gap: 0 16px; padding: 16px 0; }
+  h2 { font-size: 13.5px; }
+  h3 { font-size: 15.5px; }
+  h4 { font-size: 14.5px; }
+  time, .stack, .projects-title { font-size: 12px; }
+  ul { margin-top: 4px; }
+  li { margin-bottom: 1px; }
+  article + article { margin-top: 16px; }
+  .compact article + article { margin-top: 8px; }
+  .compact h3 { font-size: 13.5px; }
+  .projects { margin-top: 10px; padding: 11px 14px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .projects-title { margin-bottom: 5px; }
+  .project + .project { margin-top: 11px; }
+  .stack { margin-top: 3px; }
+  h3, h4, .summary, .projects-title { break-after: avoid; }
+  li, .project, .compact article, dl > div, article:not(:has(.projects)) { break-inside: avoid; }
 }
